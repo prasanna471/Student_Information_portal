@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Student Information Portal</h1>
+            <p>Dr. RVR NRI Institute of Technology</p>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#departments">Departments</a>
+            <a href="#students">Students</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Student Information Portal</h2>
+            <p>Your gateway to academic information and student resources.</p>
+            <a href="#students" class="btn">Explore Students</a>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <h2>6+</h2>
+            <p>Departments</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>1000+</h2>
+            <p>Students</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>50+</h2>
+            <p>Faculty Members</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>20+</h2>
+            <p>Academic Programs</p>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Our Institution</h2>
+        <p>
+            Dr. RVR NRI Institute of Technology provides students
+            with opportunities to develop their technical knowledge,
+            practical skills and professional abilities.
+        </p>
+    </section>
+
+    <section id="departments" class="section">
+        <h2>Our Departments</h2>
+
+        <div class="department-container">
+            <div class="department-card">Computer Science and Engineering</div>
+            <div class="department-card">Computer Science and Engineering (AI)</div>
+            <div class="department-card">Electronics and Communication Engineering</div>
+            <div class="department-card">Information Technology</div>
+            <div class="department-card">Pharmacy</div>
+            <div class="department-card">Mechanical Engineering</div>
+        </div>
+    </section>
+
+    <section id="students" class="section">
+        <h2>Student Information</h2>
+        <p class="note">The following are sample student records for demonstration.</p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Student Name</th>
+                        <th>Department</th>
+                        <th>Year</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Saiya Reddy</td>
+                        <td>CSM</td>
+                        <td>First Year</td>
+                        <td>Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Keerthi Rani</td>
+                        <td>CSE</td>
+                        <td>First Year</td>
+                        <td>Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Divya Sree</td>
+                        <td>ECE</td>
+                        <td>First Year</td>
+                        <td>Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Harika Devi</td>
+                        <td>IT</td>
+                        <td>First Year</td>
+                        <td>Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>Manasa</td>
+                        <td>CSM</td>
+                        <td>First Year</td>
+                        <td>Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>6</td>
+                        <td>Pravallika</td>
+                        <td>CSE</td>
+                        <td>First Year</td>
+                        <td>Active</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Academic Information</h2>
+
+        <div class="academic-container">
+            <div class="academic-card">
+                <h3>Academic Programs</h3>
+                <p>Explore different engineering and academic programs.</p>
+            </div>
+
+            <div class="academic-card">
+                <h3>Learning Resources</h3>
+                <p>Access useful academic information and learning resources.</p>
+            </div>
+
+            <div class="academic-card">
+                <h3>Student Support</h3>
+                <p>Find information related to student activities and support.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <h2>Contact Information</h2>
+        <p>Dr. RVR NRI Institute of Technology</p>
+        <p>Pothavarappadu, Andhra Pradesh, India</p>
+    </section>
+
+    <footer>
+        <p>Student Information Portal | Mini Project</p>
+        <p>Developed using HTML5 and CSS3</p>
+    </footer>
+
+</body>
+</html>
